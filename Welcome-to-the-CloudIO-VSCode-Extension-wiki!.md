@@ -1,5 +1,3 @@
-### Welcome to the CloudIO-VSCode-Extension wiki! ###
-
 Step to start:
 
 1. Install [Visual Studio Code](https://code.visualstudio.com/).
